@@ -66,7 +66,7 @@ dependencies {
     implementation("org.liquibase:liquibase-core:$liquibaseVersion")
 
     // h2database
-    testImplementation("com.h2database:h2:2.5.252")
+    testImplementation("com.h2database:h2:2.6.260")
     // connection pool
     testImplementation("com.zaxxer:HikariCP:$hikariCpVersion")
 }
